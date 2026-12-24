@@ -34,9 +34,4 @@ FROM products GROUP BY category;
 SELECT employee_name FROM employees WHERE manager_id IS NULL;
 -- Find orders placed during 2025
 SELECT * FROM orders WHERE YEAR(order_date) = 2025;
--- Display each order with the customer's name and order date
-SELECT o.order_id,c.customer_name,o.order_date
-FROM orders o
-INNER JOIN customers c 
-ON o.customer_id = c.customer_id;
--- 
+
